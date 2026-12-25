@@ -9,12 +9,23 @@ AllCops:
   TargetRubyVersion: 4.0
   SuggestExtensions: false
 
+# The canonical source owns the style of this shared file; it cannot be edited here.
+Layout/HashAlignment:
+  Exclude:
+    - 'scripts/test-shared-sync.rb'
+
 Layout/LineLength:
   Max: 100
+  Exclude:
+    - 'scripts/test-shared-sync.rb'
 
 Metrics/BlockLength:
   Exclude:
     - 'db/migrations/**/*.rb'
+
+Metrics/MethodLength:
+  Exclude:
+    - 'scripts/test-shared-sync.rb'
 
 RSpec/DescribeClass:
   Exclude:
